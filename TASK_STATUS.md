@@ -18,7 +18,7 @@ _Last updated: 2026-12-13_
 | Dynamic obstacles extension with replanning, waiting and blocked detection | `tests/test_dynamic.py`; demo reached goal in 45 steps, 6 replans |
 | Versioned JSON contract v1.0.0 + JSON Schemas, sensor-fusion position estimate input, health check | `tests/test_interface.py` validates responses against schemas; `python main.py health` exit 0 |
 | README (problem, A\*, Dijkstra, heuristics, complexity, methodology, results, limitations, future work), MIT LICENSE, .gitignore, requirements, pyproject | files present; secret / personal-path scan clean |
-| GitHub Actions workflow (Ubuntu + Windows, Python 3.10/3.12/3.13: lint, health, tests, quick benchmark) | workflow written; **not yet run on GitHub** (repo not pushed) |
+| GitHub Actions workflow (Ubuntu + Windows, Python 3.10/3.12/3.13: lint, health, tests, quick benchmark) | run 49057154106 passed: all 6 jobs (lint, health check, 111 tests, quick benchmark) |
 
 ## Results
 
@@ -36,8 +36,7 @@ expansions). Covered by `test_astar_expands_only_the_path_on_open_grid`; the ben
 
 ## Remaining / not done
 
-- CI has not executed on GitHub: the repository is initialised locally, nothing committed or pushed.
-- Python 3.10 compatibility is by construction (no 3.11+ syntax) but only tested locally on CPython 3.14.
+- Actions use `actions/checkout@v4` / `setup-python@v5`, which GitHub flags as Node 20 (deprecated, still runs).
 - Q-learning: deliberately not implemented (directive: only after core work).
 - Incremental replanning (D\* Lite), non-uniform map families: future work.
 
