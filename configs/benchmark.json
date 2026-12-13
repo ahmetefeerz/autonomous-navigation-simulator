@@ -1,0 +1,13 @@
+{
+  "benchmark": {
+    "sizes": [32, 64, 128, 256],
+    "densities": [0.0, 0.1, 0.2, 0.3, 0.4],
+    "movements": [{"diagonal": false}, {"diagonal": true, "corner_cutting": false}],
+    "algorithms": ["astar", "dijkstra"],
+    "scenarios_per_cell": 25,
+    "repeats": 3,
+    "seed": 2026,
+    "measure_memory": true,
+    "min_start_goal_fraction": 0.5
+  }
+}

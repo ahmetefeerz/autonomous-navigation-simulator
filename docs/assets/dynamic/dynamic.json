@@ -1,0 +1,144 @@
+{
+  "status": "reached",
+  "steps": 45,
+  "travelled_cost": 51.2132,
+  "replans": 6,
+  "start": [
+    21,
+    5
+  ],
+  "goal": [
+    5,
+    37
+  ],
+  "applied_events": [
+    {
+      "step": 5,
+      "cell": [
+        20,
+        15
+      ]
+    },
+    {
+      "step": 10,
+      "cell": [
+        19,
+        19
+      ]
+    },
+    {
+      "step": 15,
+      "cell": [
+        17,
+        23
+      ]
+    },
+    {
+      "step": 20,
+      "cell": [
+        19,
+        29
+      ]
+    },
+    {
+      "step": 25,
+      "cell": [
+        14,
+        29
+      ]
+    },
+    {
+      "step": 30,
+      "cell": [
+        8,
+        28
+      ]
+    }
+  ],
+  "replan_log": [
+    {
+      "step": 0,
+      "position": [
+        21,
+        5
+      ],
+      "reason": "initial",
+      "success": true,
+      "planning_time_ms": 0.779,
+      "expanded_nodes": 220,
+      "new_path_length": 43.89949493661166
+    },
+    {
+      "step": 5,
+      "position": [
+        20,
+        10
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.634,
+      "expanded_nodes": 191,
+      "new_path_length": 40.14213562373095
+    },
+    {
+      "step": 10,
+      "position": [
+        22,
+        15
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.474,
+      "expanded_nodes": 143,
+      "new_path_length": 34.899494936611674
+    },
+    {
+      "step": 15,
+      "position": [
+        20,
+        20
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.405,
+      "expanded_nodes": 115,
+      "new_path_length": 29.899494936611667
+    },
+    {
+      "step": 20,
+      "position": [
+        21,
+        24
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.314,
+      "expanded_nodes": 85,
+      "new_path_length": 25.48528137423857
+    },
+    {
+      "step": 25,
+      "position": [
+        16,
+        27
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.226,
+      "expanded_nodes": 59,
+      "new_path_length": 22.899494936611667
+    },
+    {
+      "step": 30,
+      "position": [
+        12,
+        24
+      ],
+      "reason": "route_blocked",
+      "success": true,
+      "planning_time_ms": 0.1,
+      "expanded_nodes": 26,
+      "new_path_length": 17.071067811865476
+    }
+  ]
+}

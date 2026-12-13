@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "navsim/plan_response.v1.json",
+  "title": "navsim plan response v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "algorithm", "start", "goal", "start_source", "path",
+               "path_length", "planning_time_ms", "expanded_nodes", "visited_nodes", "message", "errors"],
+  "properties": {
+    "schema_version": {"type": "string", "pattern": "^1\\.\\d+\\.\\d+$"},
+    "status": {"enum": ["success", "no_path", "invalid_start", "invalid_goal", "invalid_request"]},
+    "algorithm": {"enum": ["astar", "dijkstra", null]},
+    "start": {"oneOf": [{"$ref": "#/$defs/cell"}, {"type": "null"}]},
+    "goal": {"oneOf": [{"$ref": "#/$defs/cell"}, {"type": "null"}]},
+    "start_source": {"enum": ["request", "estimated_position", null]},
+    "path": {"type": "array", "items": {"$ref": "#/$defs/cell"}},
+    "path_length": {"type": ["number", "null"], "description": "sum of step costs (1 or sqrt 2), cells"},
+    "planning_time_ms": {"type": ["number", "null"]},
+    "expanded_nodes": {"type": "integer", "minimum": 0},
+    "visited_nodes": {"type": "integer", "minimum": 0},
+    "position_std_cells": {"type": "number", "minimum": 0},
+    "message": {"type": "string"},
+    "errors": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "cell": {"type": "array", "items": {"type": "integer"}, "minItems": 2, "maxItems": 2}
+  }
+}

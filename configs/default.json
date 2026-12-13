@@ -1,0 +1,19 @@
+{
+  "environment": {
+    "width": 60,
+    "height": 45,
+    "obstacle_density": 0.28,
+    "seed": 4,
+    "min_start_goal_fraction": 0.6
+  },
+  "dynamic": {
+    "environment": {"width": 40, "height": 30, "obstacle_density": 0.22, "seed": 3, "min_start_goal_fraction": 0.7},
+    "movement": {"diagonal": true, "corner_cutting": false},
+    "algorithm": "astar",
+    "block_every": 5,
+    "block_lookahead": 4,
+    "max_blocks": 6,
+    "max_steps": 2000,
+    "seed": 7
+  }
+}

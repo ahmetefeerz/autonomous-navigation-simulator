@@ -1,0 +1,10 @@
+{
+  "benchmark": {
+    "sizes": [16, 32],
+    "densities": [0.1, 0.3],
+    "movements": [{"diagonal": false}, {"diagonal": true}],
+    "scenarios_per_cell": 5,
+    "repeats": 2,
+    "seed": 1
+  }
+}

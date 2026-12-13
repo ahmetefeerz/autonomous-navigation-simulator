@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "occupancy_grid": {
+    "width": 8,
+    "height": 6,
+    "resolution": 1.0,
+    "origin": [
+      0.0,
+      0.0
+    ],
+    "data": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "goal": [
+    5,
+    7
+  ],
+  "algorithm": "astar",
+  "movement": {
+    "diagonal": true,
+    "corner_cutting": false
+  },
+  "estimated_position": {
+    "schema_version": "1.0.0",
+    "frame": "map",
+    "x": 0.6,
+    "y": 0.4,
+    "covariance": [
+      [
+        0.09,
+        0.01
+      ],
+      [
+        0.01,
+        0.04
+      ]
+    ],
+    "timestamp": 1734000000.0,
+    "source": "gps-imu-fusion"
+  }
+}
